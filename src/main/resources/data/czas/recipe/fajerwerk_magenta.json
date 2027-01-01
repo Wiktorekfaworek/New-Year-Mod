@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W",
+    "F"
+  ],
+  "key": {
+    "W": "minecraft:magenta_wool",
+    "F": "minecraft:firework_rocket"
+  },
+  "result": {
+    "id": "minecraft:firework_rocket",
+    "count": 1,
+    "components": {
+      "minecraft:fireworks": {
+        "flight_duration": 2,
+        "explosions": [
+          {
+            "shape": "large_ball",
+            "colors": [
+              12801229
+            ],
+            "has_trail": true,
+            "has_twinkle": true
+          }
+        ]
+      },
+      "minecraft:custom_name": "Fajerwerk karmazynowy"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "czas",
+  "version": "1.0.0",
+  "name": "New Year Mod",
+  "environment": "*",
+  "entrypoints": { "main": ["pl.czas.CzasMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
